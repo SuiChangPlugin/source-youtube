@@ -1,0 +1,20 @@
+{
+  "sdk": 1,
+  "id": "youtube",
+  "version": 5,
+  "name": "YouTube 与 YouTube Music",
+  "description": "默认匿名搜索和导入视频、Shorts、音乐及公开歌单，保留人工字幕。兼容主机优先用本机 yt-dlp 匿名选取高清画面与音轨，最高支持 4K。可单独授权 Google 只读歌单或专用网页登录。搜索音乐可输入「音乐：歌名」。",
+  "author": "匿名用户",
+  "capabilities": ["audio", "video", "playlist", "lyrics", "art", "search", "guests", "login", "lists"],
+  "oauth": "google-youtube-readonly",
+  "extractor": "yt-dlp",
+  "extractorSession": "youtube-web",
+  "hosts": ["youtube.com", "youtu.be", "youtube-nocookie.com"],
+  "domains": ["www.youtube.com", "i.ytimg.com", "googlevideo.com", "www.googleapis.com"],
+  "minRequestIntervalMs": 600,
+  "routes": [
+    {"domain": "youtube.com", "segments": ["watch", "playlist", "shorts", "live", "embed", "v"]},
+    {"domain": "youtu.be", "short": true},
+    {"domain": "youtube-nocookie.com", "segments": ["embed"]}
+  ]
+}

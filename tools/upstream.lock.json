@@ -1,0 +1,12 @@
+{
+  "youtube": {
+    "global": "YouTubeVendor",
+    "license": "MIT",
+    "files": [
+      "LICENSE",
+      "dist/main.mjs"
+    ],
+    "url": "https://registry.npmjs.org/ytsearch.js/-/ytsearch.js-2.1.3.tgz",
+    "integrity": "sha512-GYBmw4EjU0DGVIR0iRc6DjJKCj2CqpuEtEy9MZADICyAdi7At+vkTKqo+S2chttqip9VjKdvXQUGVVRTRlglZw=="
+  }
+}
