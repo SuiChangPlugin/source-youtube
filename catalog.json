@@ -1,0 +1,24 @@
+{
+  "sdk": 1,
+  "name": "YouTube 与 YouTube Music",
+  "description": "默认匿名搜索和导入视频、Shorts、音乐及公开歌单，保留人工字幕。兼容主机优先用本机 yt-dlp 匿名选取高清画面与音轨，最高支持 4K。可单独授权 Google 只读歌单或专用网页登录。搜索音乐可输入「音乐：歌名」。",
+  "entries": [
+    {
+      "id": "youtube",
+      "name": "YouTube 与 YouTube Music",
+      "author": "匿名用户",
+      "version": 5,
+      "kind": "source",
+      "description": "默认匿名搜索和导入视频、Shorts、音乐及公开歌单，保留人工字幕。兼容主机优先用本机 yt-dlp 匿名选取高清画面与音轨，最高支持 4K。可单独授权 Google 只读歌单或专用网页登录。搜索音乐可输入「音乐：歌名」。",
+      "file": "youtube.lvplugin",
+      "sha256": "0e4c09f450e056052e963ef2fd8a454ea3770710b81bd4c6850cdab1c53663be",
+      "size": 3155775,
+      "mark": "YOU",
+      "color": "FF9D72",
+      "tags": [
+        "音源"
+      ],
+      "changes": "发布第 5 版。"
+    }
+  ]
+}
